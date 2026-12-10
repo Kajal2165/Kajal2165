@@ -3,7 +3,7 @@
 **Final-year B.Tech · Computer Science (AI & ML) · Class of 2027**  
 Sitamarhi Institute of Technology, Bihar
 
-[Featured project](#featured-project) · [View my CV](YOUR_CV_LINK) · [Email me](mailto:YOUR_EMAIL)
+[Featured project](#featured-project) · [View my CV](https://drive.google.com/file/d/1p82yCwpsNLCetJnkpsjwYYMMd92u5K1F/view?usp=drivesdk) · [Email me](mailto:kajalverma0520@gmail.com)
 
 My work spans Python, Java, and SQL. During my AI and ML training at NIELIT, I worked with text and speech input. One part of software development I particularly enjoy is deciding what a program should do when the data it needs is missing.
 
@@ -43,5 +43,5 @@ A terminal-based customer support tool built with Python. Enter an order number 
 </details>
 
 ## CV and contact
-- [View my CV](YOUR_CV_LINK)
+- [View my CV](https://drive.google.com/file/d/1p82yCwpsNLCetJnkpsjwYYMMd92u5K1F/view?usp=drivesdk)
 - [Email me](mailto:kajalverma0520@gmail.com)
