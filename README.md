@@ -1,14 +1,47 @@
-# Hi, I'm Kajal Kumari
+# Kajal Kumari
 
-I'm studying Computer Science with a specialization in Artificial Intelligence and Machine Learning at Sitamarhi Institute of Technology, Bihar (B.Tech, class of 2027).
+**Final-year B.Tech · Computer Science (AI & ML) · Class of 2027**  
+Sitamarhi Institute of Technology, Bihar
 
-During my AI and ML training at NIELIT, I used Python to work with text and data. I'm interested in a practical question about support software. When someone asks about an order, how does the program decide which information it can show them?
+[Featured project](#featured-project) · [View my CV](YOUR_CV_LINK) · [Email me](mailto:YOUR_EMAIL)
 
-## Practice project
+My work spans Python, Java, and SQL. During my AI and ML training at NIELIT, I worked with text and speech input. One part of software development I particularly enjoy is deciding what a program should do when the data it needs is missing.
 
-**Order Status Helper** is a small Python program that explores that question. It reads sample orders from a CSV file, checks which customer owns the order, and gives the customer a status or a next step. Look for `order-status-helper` in my repositories.
+## Featured project
+
+### [Order Status Helper](https://github.com/YOUR_GITHUB_USERNAME/order-status-helper)
+
+A terminal-based customer support tool built with Python. Enter an order number to check its status against a sample order register. The lookup checks both the order number and the customer ID before displaying a result.
+
+<details>
+<summary><strong>Explore three sample lookups</strong></summary>
+
+| Order | What the customer sees | Design decision |
+| --- | --- | --- |
+| `ORD-101` | Shipped | The order belongs to the current customer and has a recorded status. |
+| `ORD-103` | No matching order on this account | An order belonging to someone else gets the same reply as an unknown number. |
+| `ORD-104` | Please contact support for a status update | The order exists, but its status is missing. |
+
+</details>
+
+## Technical background
+
+| Area | Experience |
+| --- | --- |
+| Programming | Python, Java, C/C++, SQL |
+| AI and data | NumPy, pandas, text processing, speech recognition |
+| Foundations | Data structures, algorithms, operating systems, cloud computing |
+
+<details>
+<summary><strong>Training and certifications</strong></summary>
+
+- **NIELIT** — Completed 90 hours of AI and ML training with Python, earning an S grade.
+- **Diptech Technologies** — Completed a Java programming internship with a performance score of 94%.
+- **North Bihar Power Distribution Company Ltd.** — Trained with the IT department in Patna.
+- **NPTEL, IIT Kharagpur** — Earned Elite certificates in Cloud Computing and Introduction to Internet of Things.
+
+</details>
 
 ## CV and contact
-
 - [View my CV](YOUR_CV_LINK)
 - [Email me](mailto:kajalverma0520@gmail.com)
