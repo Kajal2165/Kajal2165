@@ -11,4 +11,4 @@ During my AI and ML training at NIELIT, I used Python to work with text and data
 ## CV and contact
 
 - [View my CV](YOUR_CV_LINK)
-- [Email me](mailto:YOUR_EMAIL)
+- [Email me](mailto:kajalverma0520@gmail.com)
